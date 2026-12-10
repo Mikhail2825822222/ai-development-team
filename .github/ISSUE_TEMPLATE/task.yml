@@ -1,0 +1,50 @@
+name: Project task
+description: Единый шаблон задачи проекта
+title: "[TASK] "
+labels: ["type: feature"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Контекст и проблема
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Ожидаемый результат
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Объём и ограничения
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Критерии приёмки
+      placeholder: "- [ ] Проверяемое условие"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Профиль исполнителя
+      options:
+        - Project Manager
+        - System Analyst
+        - Technical Lead
+        - UX/UI Designer
+        - Backend Developer
+        - Frontend Developer
+        - Multimedia Engineer
+        - QA Engineer
+        - DevOps Engineer
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Зависимости и исходные материалы
